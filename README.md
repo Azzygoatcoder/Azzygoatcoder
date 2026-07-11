@@ -21,7 +21,7 @@
 >  NAME....: Yuyukocutie
 >  ROLE....: Coding Hobbyist · Open Source Contributor
 >  SCHOOL..: Shanghai Jiao Tong University · 智能感知
->  YEAR....: Sophomore (大二)
+>  YEAR....: Junior (大三)
 >  MOTTO...: "Vibe Coding, Vibing Life"
 >  STATUS..: ACTIVE — PRs merged, releases shipped 🚀
 ```
