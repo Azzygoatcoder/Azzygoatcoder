@@ -3,16 +3,16 @@
 <pre>
  █████╗ ███████╗███████╗██╗   ██╗ ██████╗  ██████╗  █████╗ ████████╗
 ██╔══██╗╚══███╔╝╚══███╔╝╚██╗ ██╔╝██╔════╝ ██╔═══██╗██╔══██╗╚══██╔══╝
-███████║  ███╔╝   ███╔╝  ╚████╔╝ ██║  ███╗██║   ██║███████║   ██║   
-██╔══██║ ███╔╝   ███╔╝    ╚██╔╝  ██║   ██║██║   ██║██╔══██║   ██║   
-██║  ██║███████╗███████╗   ██║   ╚██████╔╝╚██████╔╝██║  ██║   ██║   
-╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝    ╚═════╝  ╚═════╝ ╚═╝  ╚═╝   ╚═╝   
-           ██████╗ ██████╗ ██████╗ ███████╗██████╗                       
-          ██╔════╝██╔═══██╗██╔══██╗██╔════╝██╔══██╗                      
-          ██║     ██║   ██║██║  ██║█████╗  ██████╔╝                      
-          ██║     ██║   ██║██║  ██║██╔══╝  ██╔══██╗                      
-          ╚██████╗╚██████╔╝██████╔╝███████╗██║  ██║                      
-           ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝                      
+███████║  ███╔╝   ███╔╝  ╚████╔╝ ██║  ███╗██║   ██║███████║   ██║
+██╔══██║ ███╔╝   ███╔╝    ╚██╔╝  ██║   ██║██║   ██║██╔══██║   ██║
+██║  ██║███████╗███████╗   ██║   ╚██████╔╝╚██████╔╝██║  ██║   ██║
+╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝    ╚═════╝  ╚═════╝ ╚═╝  ╚═╝   ╚═╝
+           ██████╗ ██████╗ ██████╗ ███████╗██████╗
+          ██╔════╝██╔═══██╗██╔══██╗██╔════╝██╔══██╗
+          ██║     ██║   ██║██║  ██║█████╗  ██████╔╝
+          ██║     ██║   ██║██║  ██║██╔══╝  ██╔══██╗
+          ╚██████╗╚██████╔╝██████╔╝███████╗██║  ██║
+           ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝
 </pre>
 
 ```
@@ -37,11 +37,13 @@
 <table>
 <tr><td>
 
-### 🥇 `kuan-er/sjtu-agent`
+### 🥇 [`kuan-er/sjtu-agent`](https://github.com/kuan-er/sjtu-agent)
 <img src="https://img.shields.io/badge/ROLE-Maintainer-00ff41?style=flat-square" />
 <img src="https://img.shields.io/badge/COMMITS-397-00ff41?style=flat-square" />
 <img src="https://img.shields.io/badge/RANK-Top_1-00ff41?style=flat-square" />
-<img src="https://img.shields.io/badge/STARS-81-00ff41?style=flat-square" />
+<img src="https://img.shields.io/github/stars/kuan-er/sjtu-agent?style=flat-square&color=00ff41&label=STARS" />
+<img src="https://img.shields.io/github/forks/kuan-er/sjtu-agent?style=flat-square&color=00ff41&label=FORKS" />
+<img src="https://img.shields.io/github/v/release/kuan-er/sjtu-agent?style=flat-square&color=00ff41&label=RELEASE" />
 <br><br>
 
 > 多智能体系统 · 维护者 · 已发布至 v0.10.0
@@ -51,13 +53,10 @@
 `Python` `Multi-Agent` `Claude Code` `MCP`
 
 </td></tr>
-</table>
-
-<table>
 <tr><td>
 
-### 🚀 `research-pilot` <sup>原创</sup>
-<img src="https://img.shields.io/badge/STARS-1-00ff41?style=flat-square" />
+### 🚀 [`research-pilot`](https://github.com/Azzygoatcoder/research-pilot) <sup>原创</sup>
+<img src="https://img.shields.io/github/stars/Azzygoatcoder/research-pilot?style=flat-square&color=00ff41&label=STARS" />
 <img src="https://img.shields.io/badge/STATUS-Active-00ff41?style=flat-square" />
 <br><br>
 
@@ -77,12 +76,9 @@
 `Python` `Multi-Agent` `RAG` `Research`
 
 </td></tr>
-</table>
-
-<table>
 <tr><td>
 
-### 🛌 `Auto-claude-code-research-in-sleep` (ARIS) <sup>Personal Fork</sup>
+### 🛌 [`Auto-claude-code-research-in-sleep`](https://github.com/Azzygoatcoder/Auto-claude-code-research-in-sleep) (ARIS) <sup>Personal Fork</sup>
 <br>
 
 > ARIS ⚔️ — my personal fork, kept & actively used for my own ML research workflows. Lightweight Markdown-only skills: cross-model review loops, idea discovery, and experiment automation.
@@ -124,11 +120,11 @@
 <div align="center">
 
 <a href="https://github.com/Azzygoatcoder">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Azzygoatcoder&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azzygoatcoder&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6" />
+  <img height="160em" src="https://sjtu-github-stats.vercel.app/api?username=Azzygoatcoder&show_icons=true&theme=chartreuse-dark&hide_border=true&include_all_commits=true" />
+  <img height="160em" src="https://sjtu-github-stats.vercel.app/api/top-langs/?username=Azzygoatcoder&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6" />
 </a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Azzygoatcoder&theme=chartreuse-dark&hide_border=true&area=true" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Azzygoatcoder&bg_color=0d1117&color=00ff41&line=00ff41&point=00ff41&area=true&hide_border=true&title_color=00ff41&custom_title=Contribution%20Graph" width="95%" />
 
 </div>
 
@@ -142,7 +138,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Azzygoatcoder&theme=matrix&no-bg=true&no-frame=true&column=4&margin-w=8&margin-h=8" />
+<img src="https://sjtu-trophies.vercel.app/?username=Azzygoatcoder&theme=matrix&no-bg=true&no-frame=true&column=4&margin-w=8&margin-h=8" />
 
 </div>
 
