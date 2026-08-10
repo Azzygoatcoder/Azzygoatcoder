@@ -82,10 +82,10 @@
 <table>
 <tr><td>
 
-### 🛌 `Auto-claude-code-research-in-sleep` (ARIS) <sup>Fork</sup>
+### 🛌 `Auto-claude-code-research-in-sleep` (ARIS) <sup>Personal Fork</sup>
 <br>
 
-> ARIS ⚔️ — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in.
+> ARIS ⚔️ — my personal fork, kept & actively used for my own ML research workflows. Lightweight Markdown-only skills: cross-model review loops, idea discovery, and experiment automation.
 
 `Claude Code` `Research` `Skills`
 
