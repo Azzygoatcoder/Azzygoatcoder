@@ -38,15 +38,15 @@
 <tr><td>
 
 ### 🥇 `kuan-er/sjtu-agent`
-<img src="https://img.shields.io/badge/ROLE-Core_Contributor-00ff41?style=flat-square" />
-<img src="https://img.shields.io/badge/COMMITS-262-00ff41?style=flat-square" />
+<img src="https://img.shields.io/badge/ROLE-Maintainer-00ff41?style=flat-square" />
+<img src="https://img.shields.io/badge/COMMITS-397-00ff41?style=flat-square" />
 <img src="https://img.shields.io/badge/RANK-Top_1-00ff41?style=flat-square" />
-<img src="https://img.shields.io/badge/STARS-69-00ff41?style=flat-square" />
+<img src="https://img.shields.io/badge/STARS-81-00ff41?style=flat-square" />
 <br><br>
 
-> 多智能体系统 · 主要贡献者 · 已发布 4 个版本
+> 多智能体系统 · 维护者 · 已发布至 v0.10.0
 >
-> Multi-agent system for SJTU. Top contributor, shipped 4 releases.
+> Multi-agent system for SJTU. Maintainer, shipped to v0.10.0.
 
 `Python` `Multi-Agent` `Claude Code` `MCP`
 
@@ -75,22 +75,6 @@
 ```
 
 `Python` `Multi-Agent` `RAG` `Research`
-
-</td></tr>
-</table>
-
-<table>
-<tr><td>
-
-### 🔗 `sjtu-agent-feishu` <sup>WIP</sup>
-<img src="https://img.shields.io/badge/STATUS-Work_In_Progress-ffaa00?style=flat-square" />
-<br><br>
-
-> sjtu-agent 飞书集成扩展，让 Agent 能力接入飞书消息与 Bot。
->
-> Feishu (Lark) integration for sjtu-agent — bring agent capabilities to messaging & bots.
-
-`Python` `Feishu API` `Bot`
 
 </td></tr>
 </table>
