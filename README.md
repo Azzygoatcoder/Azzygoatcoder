@@ -28,9 +28,9 @@
     </td>
     <td width="34%" valign="top" align="center">
       <h3>📊 Stats</h3>
-      <img src="https://github-readme-stats.vercel.app/api?username=Azzygoatcoder&show_icons=true&hide_border=true&bg_color=0d1117&title_color=06b6d4&text_color=c9d1d9&icon_color=06b6d4&include_all_commits=true" />
+      <img src="https://sjtu-github-stats.vercel.app/api?username=Azzygoatcoder&show_icons=true&hide_border=true&bg_color=0d1117&title_color=06b6d4&text_color=c9d1d9&icon_color=06b6d4&include_all_commits=true" />
       <br><br>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azzygoatcoder&layout=compact&hide_border=true&bg_color=0d1117&title_color=06b6d4&text_color=c9d1d9&langs_count=6" />
+      <img src="https://sjtu-github-stats.vercel.app/api/top-langs/?username=Azzygoatcoder&layout=compact&hide_border=true&bg_color=0d1117&title_color=06b6d4&text_color=c9d1d9&langs_count=6" />
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🔬 research-pilot</h3>
